@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasir Akhtar — Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#home">Ya<span>sirAkht</span>ar</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" aria-label="Open menu"><i class="fas fa-bars"></i></div>
+  </div>
+  <div class="nav-mobile" id="mobile-menu">
+    <a href="#home" onclick="closeMobile()">Home</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Available for work</div>
+      <h1 class="hero-name">
+        Yasir<br>
+        <span class="accent-indigo">Akhtar</span>
+      </h1>
+      <div class="hero-role">I'm a <span id="typed-hero"></span></div>
+      <p class="hero-desc">A passionate technology enthusiast from University of Peshawar, crafting modern web experiences, mobile apps, and creative digital designs.</p>
+      <div class="hero-ctas">
+        <a href="https://yasirkhan543232@gmail.com" class="btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        <!-- <a href="#about" class="btn-outline"><i class="fas fa-user"></i> About Me</a> -->
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-glow"></div>
+        <div class="hero-avatar-ring"></div>
+        <div class="hero-avatar-box">
+          <!-- <div class="hero-avatar-initials">YA</div> -->
+          <!-- <div class="hero-avatar-name">Yasir Akhtar</div> -->
+          <!-- <div class="hero-avatar-sub">Developer & Designer</div> -->
+          <!-- <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-val">3.3</div>
+              <div class="hero-stat-label">GPA</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-val">3+</div>
+              <div class="hero-stat-label">Semesters</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-val">5+</div>
+              <div class="hero-stat-label">Skills</div>
+            </div>
+          </div> -->
+        </div>
+        <div class="badge-float bf-1"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="badge-float bf-2"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="badge-float bf-3"><i class="fab fa-flutter" style="color:#54c5f8"></i> Flutter</div>
+        <div class="badge-float bf-4"><i class="fab fa-Js-alt"></i> JavaScript</div>
+        <div class="badge-float bf-5"><i class="fab fa-sql-alt"></i> SQL</div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section">
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <div class="section-label">Who I am</div>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">I am a passionate and creative technology enthusiast with skills in Graphic Designing, Mobile App Development, and Web Development. Currently studying at University of Peshawar, I have completed a 3-month Mobile App Development course from NAVTTC, gaining hands-on experience in real-world projects.</p>
+        <div class="about-details">
+          <div class="detail-chip">
+            <div class="detail-chip-label">Name</div>
+            <div class="detail-chip-val">Yasir Akhtar</div>
+          </div>
+          <div class="detail-chip">
+            <div class="detail-chip-label">Location</div>
+            <div class="detail-chip-val">Pabbi, Nowshera, Pakistan</div>
+          </div>
+          <div class="detail-chip">
+            <div class="detail-chip-label">University</div>
+            <div class="detail-chip-val">University of Peshawar</div>
+          </div>
+          <div class="detail-chip">
+            <div class="detail-chip-label">Status</div>
+            <div class="detail-chip-val">3rd Semester</div>
+          </div>
+        </div>
+        <a href="cv.docx" class="btn-primary" style="display:inline-flex"><i class="fas fa-download"></i> Download CV</a>
+      </div>
+      <div class="about-right reveal reveal-delay-2">
+        <div class="about-visual">
+          <div class="gpa-ring">
+            <div class="gpa-circle">
+              <svg viewBox="0 0 120 120" width="120" height="120">
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="8"/>
+                <circle cx="60" cy="60" r="52" fill="none"
+                  stroke="url(#gpaGrad)" stroke-width="8"
+                  stroke-linecap="round"
+                  stroke-dasharray="327"
+                  stroke-dashoffset="82"
+                  id="gpa-circle-path"/>
+                <defs>
+                  <linearGradient id="gpaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#4F46E5"/>
+                    <stop offset="100%" stop-color="#06B6D4"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="gpa-circle-text">
+                <span class="gpa-val">3.3</span>
+                <span class="gpa-label">GPA</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-mini-stats">
+            <div class="mini-stat">
+              <div class="mini-stat-val">3+</div>
+              <div class="mini-stat-label">Projects</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-val">5+</div>
+              <div class="mini-stat-label">Course</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-val">5+</div>
+              <div class="mini-stat-label">Tech Stack</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section">
+    <div style=" margin-bottom:3.5rem" class="reveal">
+      <div class="section-label" style="justify-content:center">What I do</div>
+      <h2 class="section-title">My Services</h2>
+      <!-- <p class="section-sub" style="margin: 0 auto">From pixel-perfect websites to powerful mobile apps — I bring ideas to life across platforms.</p> -->
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon si-1"><i class="fas fa-code"></i></div>
+        <div class="service-title">Web Development</div>
+        <p class="service-desc">Building responsive, fast, and accessible websites using modern HTML, CSS, and JavaScript. Clean code and intuitive user experiences.</p>
+        <div class="service-tags">
+          <span class="service-tag">HTML5</span>
+          <span class="service-tag">CSS3</span>
+          <span class="service-tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon si-2"><i class="fas fa-paint-brush"></i></div>
+        <div class="service-title">Graphic Design</div>
+        <p class="service-desc">Creative logo design, social media visuals, UI concepts, and branding using modern design tools and a sharp eye for aesthetics.</p>
+        <div class="service-tags">
+          <span class="service-tag">Logo Design</span>
+          <span class="service-tag">UI/UX</span>
+          <span class="service-tag">Branding</span>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon si-3"><i class="fas fa-mobile-alt"></i></div>
+        <div class="service-title">Mobile App Development</div>
+        <p class="service-desc">Crafting cross-platform mobile applications with Flutter. Smooth animations, clean architecture, and great user experiences.</p>
+        <div class="service-tags">
+          <span class="service-tag">Flutter</span>
+          <span class="service-tag">Dart</span>
+          <span class="service-tag">Cross-Platform</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section">
+    <div class="skills-grid">
+      <div class="skills-left reveal">
+        <div class="section-label">What I know</div>
+        <h2 class="section-title">My Skills</h2>
+        <p>I am a creative and passionate developer with a strong foundation across web, mobile, and design. I continuously improve through practical projects and learning.</p>
+        <div class="skill-bars" id="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-bar-name"><i class="fab fa-html5"></i> HTML</span>
+              <span class="skill-bar-pct">100%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-bar-name"><i class="fab fa-css3-alt"></i> CSS</span>
+              <span class="skill-bar-pct">100%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="100"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-bar-name"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="skill-bar-pct">70%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="70"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-bar-name"><i class="fas fa-mobile-alt"></i> Flutter</span>
+              <span class="skill-bar-pct">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-bar-name"><i class="fas fa-database"></i> SQL</span>
+              <span class="skill-bar-pct">50%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="50"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-right reveal reveal-delay-2">
+        <div class="section-label" style="margin-top:3.5rem">Tech Stack</div>
+        <div class="tech-grid" style="margin-top:1rem">
+          <div class="tech-chip tc-html"><i class="fab fa-html5"></i><div class="tech-chip-name">HTML5</div></div>
+          <div class="tech-chip tc-css"><i class="fab fa-css3-alt"></i><div class="tech-chip-name">CSS3</div></div>
+          <div class="tech-chip tc-js"><i class="fab fa-js-square"></i><div class="tech-chip-name">JavaScript</div></div>
+          <div class="tech-chip tc-flutter"><i class="fas fa-mobile-alt"></i><div class="tech-chip-name">Flutter</div></div>
+          <div class="tech-chip tc-sql"><i class="fas fa-database"></i><div class="tech-chip-name">SQL</div></div>
+          <!-- <div class="tech-chip tc-figma"><i class="fab fa-figma"></i><div class="tech-chip-name">Figma</div></div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section">
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <div class="section-label">Let's talk</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub" style="margin-bottom:0">Have a project in mind? I'd love to hear about it. Send me a message and let's build something great together.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon ci-1"><i class="fas fa-user"></i></div>
+            <div>
+              <div class="contact-item-title">Name</div>
+              <div class="contact-item-val">Yasir Akhtar</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon ci-2"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-item-title">Location</div>
+              <div class="contact-item-val">Pabbi, Nowshera, Pakistan</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon ci-3"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-item-title">Email</div>
+              <div class="contact-item-val">yasirkhan543232@gmail.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right reveal reveal-delay-2">
+        <div class="contact-form-card">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="What's this about?">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button class="form-submit" onclick="handleSubmit(this)">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>Created by <a href="#">Yasir Akhtar</a> &nbsp;·&nbsp;| © 2026 All rights reserved.</span>
+</footer>
+
+<!-- TYPED.JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
+<script src="port.js"></script>
+
+</body>
+</html>
